@@ -1,0 +1,1 @@
+The creation of my VMs went incredibly smoothly with the only discrepancy being a slight change in how I setup my Ubuntu environment. I was asked for a username and password earlier than I was expecting based on the instructions given to us. This is all stuff I've done many times in the past so it wasn't a challenge but a fun refresher nonetheless. 
