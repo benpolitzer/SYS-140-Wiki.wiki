@@ -1,4 +1,4 @@
-# **Number Systems - Decimal, Binary, Octal, and Hexademical**
+### **Number Systems - Decimal, Binary, Octal, and Hexademical**
 
 * a base or a radix can be defined as the number of digits or combination of digits and letters that a system of counting uses to represent certain numbers
 * * Base 10 - Decimal
