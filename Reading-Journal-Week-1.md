@@ -19,7 +19,7 @@
 
 ***
 
-**Hexadecimal Notation**
+## **Hexadecimal Notation**
 
 * Hexadecimal uses digits 0-9 along with characters starting from A to F 
 * * Altogether there are 16 different values
@@ -35,7 +35,7 @@
 
 ***
 
-**Binary Numbers and Base Systems as Fast as Possible**
+## **Binary Numbers and Base Systems as Fast as Possible**
 
 * Binary System
 * * Data represented in 1s and 0s
@@ -56,7 +56,7 @@
 
 ***
 
-**Signed and Unsigned Numbers**
+## **Signed and Unsigned Numbers**
 
 * Computers use binary to store and process information
 * 59 in binary is 111011
