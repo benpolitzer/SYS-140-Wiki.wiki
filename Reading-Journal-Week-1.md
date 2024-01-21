@@ -1,8 +1,8 @@
 ### **Number Systems - Decimal, Binary, Octal, and Hexademical**
 
 * a base or a radix can be defined as the number of digits or combination of digits and letters that a system of counting uses to represent certain numbers
-* * Base 10 - Decimal
-* * Base 2 - Binary
+ * Base 10 - Decimal
+ * Base 2 - Binary
 * * Base 8 - Octal
 * * Base 16 - Hexademical
 * Zero is the place-holding value for all number systems above
