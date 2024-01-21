@@ -1,8 +1,8 @@
-### **Number Systems - Decimal, Binary, Octal, and Hexademical**
+### **Number Systems - Decimal, Binary, Octal, and Hexadecimal**
 
-* a base or a radix can be defined as the number of digits or combination of digits and letters that a system of counting uses to represent certain numbers
- * Base 10 - Decimal
- * Base 2 - Binary
+* a base or a radix can be defined as the number of digits or a combination of digits and letters that a system of counting uses to represent certain numbers
+* * Base 10 - Decimal
+* * Base 2 - Binary
 * * Base 8 - Octal
 * * Base 16 - Hexademical
 * Zero is the place-holding value for all number systems above
@@ -23,15 +23,15 @@
 
 * Hexadecimal uses digits 0-9 along with characters starting from A to F 
 * * Altogether there are 16 different values
-* * One single hexademical digit can be represented by four binary digits
+* * One single hexadecimal digit can be represented by four binary digits
 
 ![Hexadecimal and Binary](https://github.com/benpolitzer/SYS-140-Wiki/assets/122931179/4d34009d-d030-4ad9-b8f6-7b8d04dade66)
 
 * Java and C use 0x or 0X to represent hexadecimal numbers
 * * For example, 0xa8b3d is the same as 0xA6B3D
 * To convert hexadecimal to binary…
-* * Split the binary digits into 4 bit groups
-* * * If the number of bits is not a multiple of 4, pad the left most group with 0s
+* * Split the binary digits into 4-bit groups
+* * * If the number of bits is not a multiple of 4, pad the leftmost group with 0s
 
 ***
 
@@ -65,7 +65,7 @@
 * Assuming we have 32 bits, every number between 0 and 2 to the 32-1 will map to a unique bit pattern
 * In Two’s complement encoding, the most significant bit has a negative weight which means all negative numbers will have 1 in the most significant bit
 * * This is known as the sign bit
-* To convert an unsigned number with w-bits to a number with more than w bits, add 0s to the left
+* To convert an unsigned number with w-bits to a number with more than w-bits, add 0s to the left
 * To convert a two’s complement number with w bits, sign extension can be used
 
 
