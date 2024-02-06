@@ -1,12 +1,16 @@
-### [https://ark.intel.com/Links to an external site.](https://ark.intel.com/) gives you CPU Specifications, Supplemental Information, Memory Specifications, GPU Specifications, Expansion Options, Package Specifications, Advanced Technologies, and Security & Reliability for every CPU. Which sections has information on:
+## [https://ark.intel.com/](https://ark.intel.com/) gives you CPU Specifications, Supplemental Information, Memory Specifications, GPU Specifications, Expansion Options, Package Specifications, Advanced Technologies, and Security & Reliability for every CPU. Which sections has information on:
 
-a. Encryption technologies built in to CPU.
+###  Encryption technologies built into CPU.
+This information can be found in the Advanced Technologies tab.
 
-b. The types of graphics output the CPU is capable of.
+### The types of graphics output the CPU is capable of.
+Can be found within the GPU Specifications tab.
 
-c. Integrated Audio
+### Integrated Audio
+Listed in the Advanced Technologies tab or the Supplemental Information tab depending on the product.
 
-d. The maximum number of CPUs supported.
+### The maximum number of CPUs supported.
+This information is found within the Package Specifications tab or the Expansion Options tab.
 
 2. How might it be helpful to use a tool like the CPU stress test we used in part 2 of this lab?
 
