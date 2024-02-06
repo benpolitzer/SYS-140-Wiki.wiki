@@ -12,6 +12,12 @@ Listed in the Advanced Technologies tab or the Supplemental Information tab depe
 ### The maximum number of CPUs supported.
 This information is found within the Package Specifications tab or the Expansion Options tab.
 
-2. How might it be helpful to use a tool like the CPU stress test we used in part 2 of this lab?
+***
 
-3. What are the names of the processors you referenced in this lab. Some were manufactured by Intel, one was of your choosing,
+### How might it be helpful to use a tool like the CPU stress test we used in part 2 of this lab?
+Using a CPU stress test tool like the one we took advantage of in our lab is useful for several reasons but the two that come to mind the fastest are performance testing and system stability testing. 
+
+***
+
+### What are the names of the processors you referenced in this lab? Some were manufactured by Intel, one was of your choosing.
+Intel Core i7-9700k (personal desktop CPU), Intel Celeron Processor 7305L, Intel Xeon Gold 6418H Processo, and the Google Tensor G1.
