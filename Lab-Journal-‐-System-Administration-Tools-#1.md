@@ -1,6 +1,7 @@
 All information is taken from : [Sysinternals Utilities Index](https://learn.microsoft.com/en-us/sysinternals/downloads/)
 ### BgInfo
 <path> - Specifies the name of a configuration file to use for the current session. Changes to the configuration are automatically saved back to the file when OK or Apply is pressed. If this parameter is not present BGInfo uses the default configuration information which is stored in the registry under the current user ("HKEY_CURRENT_USER\Software\Winternals\BGInfo")
+
 /timer - Specifies the timeout value for the countdown timer, in seconds. Specifying zero will update the display without displaying the configuration dialog. Specifying 300 seconds or longer disables the timer altogether.
 /popup - Causes BGInfo to create a popup window containing the configured information without updating the desktop. The information is formatted exactly as it would if displayed on the desktop, but resides in a fitted window instead. When using this option the history database is not updated.
 /silent - Suppresses error messages
